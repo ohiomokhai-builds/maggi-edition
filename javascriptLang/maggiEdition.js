@@ -175,7 +175,7 @@ let stringToNumber = 0;
           console.log("Invalid!!");
           break;
         }
-      if (number > 12 || number < 1) {s
+      if (number > 12 || number < 1) {
         break;
       }
       console.log();
