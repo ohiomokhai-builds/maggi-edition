@@ -3,7 +3,7 @@ public class MaggiEditionLyrics {
 
 	public void maggiEditionLyrics (String day) {
   int stringToNumber = 0;
-  for (int index = 0; indexs < day.length(); index++) {
+  for (int index = 0; index < day.length(); index++) {
     if (day.length() == 1) {
         stringToNumber += day.charAt(0) - '0';
     } else if (day.length() > 1) {
