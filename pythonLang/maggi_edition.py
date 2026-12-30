@@ -18,7 +18,7 @@ def maggi_edition_lyrics(string):
                 print("Fufu with egusi")
 
             case 2:
-                print("Two gizdodo")
+                print("Two gizdodo")s
                 print("Fufu with egusi")
 
             case 3:
